@@ -1,0 +1,39 @@
+#importamos librerias
+#creamos el env(ort_logging_level_warning, "name")
+#creamos el session options(numero de cors, como se van a ejecutar)
+#creamos la session(env,modelo,optiones)
+#creamos la data para los tensores (input shape,input data, gestionar el allocator, crear el tensor(memInfo,vectorDATA,Size,vectorshape))
+#correr la inferencia( AllocatorWithDefaultOptions allocator, 
+    obtener el nombre del input (auto nombre = session.GetInputName(0,allocator) -> std::string = nombre.get), output)
+
+#correr la llamada input,output en el tensor de salida(crear arreglos tipo char para los i/o que vienen del string y 
+    declaramos variable  de salida(auto tensorO = session.run(Ort::RunOptions(nullptr), char_I,&tensor_I, #entradas, char_O, #salidas)))
+
+
+#llamar la salida ( float * output_data = otput_tensors[0].GetTensorMutableData<float>())
+#creamos la inferencia a partir de la salida
+float * output_data = tensor_Ouput[0].GetTensorMutableData<float>();
+
+int num_clases  = 10;
+int predictec_clases = 0;
+
+float maxScore = output_data[0];
+
+for(int i = 0; i < num_clases ; i++){
+    if(output_data[i]>maxScore){
+        maxScore = output_data[i];
+        predicted_clases=i;
+    }
+}
+
+print(predicted: predicted_classes)
+
+return 0 
+
+#importar libreria archivos
+#cargar los archivos 
+#crear vectores para imagenes y labels
+#castear la lectura del archivo para pasarselo al vector
+#realizar for para mostrar los resultados en los vecotres
+
+

@@ -1,0 +1,74 @@
+# ==========================================
+# Directorios de Compilación (Build)
+# ==========================================
+# Ignora la carpeta común donde se generan los binarios
+
+mnist_test_images_b.bin
+mnist_test_labels_b.bin
+mnist_test-labels.bin
+mnist_test_images.bin
+[Bb]uild/
+out/
+bin/
+lib/
+
+# ==========================================
+# Archivos generados por CMake
+# ==========================================
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+Makefile
+CTestTestfile.cmake
+_deps/
+
+# ==========================================
+# Binarios y Objetos
+# ==========================================
+# Objetos y librerías estáticas/dinámicas
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+
+# Ejecutables (comunes en Windows y Linux)
+*.exe
+*.out
+*.app
+
+# Archivos de depuración
+*.pdb
+*.idb
+*.dSYM/
+
+# ==========================================
+# Configuraciones de IDEs
+# ==========================================
+# Visual Studio Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Visual Studio (Windows)
+.vs/
+*.user
+*.suo
+*.sln
+*.vcxproj
+*.filters
+
+# CLion / IntelliJ
+.idea/
+cmake-build-*/
+
+.DS_Store
+Thumbs.db
+vcpkg_installed/
+conan.lock
